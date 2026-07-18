@@ -171,9 +171,9 @@ export const emulators: Emulator[] = [
     retroAchievementsSupport: true,
   },
   {
-    name: "Mesen",
+    name: "MesenCE",
     website: "https://www.mesen.ca/",
-    repository: "https://github.com/SourMesen/Mesen2/",
+    repository: "https://github.com/nesdev-org/MesenCE",
     platforms: {
       windows: EmulatorSupportLevel.Stable,
       macos: EmulatorSupportLevel.Stable,
@@ -652,6 +652,23 @@ export const emulators: Emulator[] = [
     libretroSupport: false,
     retroAchievementsSupport: false,
   },
+  {
+    name: "ARMSX2",
+    website: "https://armsx2.net/",
+    repository: "https://github.com/ARMSX2/ARMSX2",
+    platforms: {
+      windows: EmulatorSupportLevel.Unsupported,
+      macos: EmulatorSupportLevel.Stable,
+      linux: EmulatorSupportLevel.Unsupported,
+      android: EmulatorSupportLevel.Stable,
+      ios: EmulatorSupportLevel.Stable,
+    },
+    emulating: {
+      ps2: true,
+    },
+    libretroSupport: false,
+    retroAchievementsSupport: false,
+  },
   // PS3
   {
     name: "RPCS3",
@@ -701,6 +718,41 @@ export const emulators: Emulator[] = [
     },
     emulating: {
       ps4: true,
+    },
+    libretroSupport: false,
+    retroAchievementsSupport: false,
+  },
+  // PS5
+  {
+    name: "SharpEmu",
+    website: "https://sharpemu.app/",
+    repository: "https://github.com/sharpemu/sharpemu",
+    platforms: {
+      windows: EmulatorSupportLevel.Unstable,
+      macos: EmulatorSupportLevel.Unstable,
+      linux: EmulatorSupportLevel.Unstable,
+      android: EmulatorSupportLevel.Unsupported,
+      ios: EmulatorSupportLevel.Unsupported,
+    },
+    emulating: {
+      ps5: true,
+    },
+    libretroSupport: false,
+    retroAchievementsSupport: false,
+  },
+  {
+    name: "KytyPS5",
+    website: "https://github.com/KytyPS5/KytyPS5",
+    repository: "https://github.com/KytyPS5/KytyPS5",
+    platforms: {
+      windows: EmulatorSupportLevel.Unstable,
+      macos: EmulatorSupportLevel.Unsupported,
+      linux: EmulatorSupportLevel.Unsupported,
+      android: EmulatorSupportLevel.Unsupported,
+      ios: EmulatorSupportLevel.Unsupported,
+    },
+    emulating: {
+      ps5: true,
     },
     libretroSupport: false,
     retroAchievementsSupport: false,
