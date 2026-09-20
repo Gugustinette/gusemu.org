@@ -742,7 +742,7 @@ export const emulators: Emulator[] = [
   },
   {
     name: "KytyPS5",
-    website: "https://github.com/KytyPS5/KytyPS5",
+    website: "https://kytyps5.github.io/",
     repository: "https://github.com/KytyPS5/KytyPS5",
     platforms: {
       windows: EmulatorSupportLevel.Unstable,
