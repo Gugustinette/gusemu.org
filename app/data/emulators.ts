@@ -419,9 +419,9 @@ export const emulators: Emulator[] = [
     retroAchievementsSupport: false,
   },
   {
-    name: "melonDS-android",
-    website: "https://github.com/SapphireRhodonite/melonDS-android",
-    repository: "https://github.com/SapphireRhodonite/melonDS-android",
+    name: "WatermelonDS",
+    website: "https://github.com/SapphireRhodonite/WatermelonDS",
+    repository: "https://github.com/SapphireRhodonite/WatermelonDS",
     platforms: {
       windows: EmulatorSupportLevel.Unsupported,
       macos: EmulatorSupportLevel.Unsupported,
@@ -688,9 +688,9 @@ export const emulators: Emulator[] = [
     retroAchievementsSupport: false,
   },
   {
-    name: "aps3e",
-    website: "https://github.com/aenu1/aps3e",
-    repository: "https://github.com/aenu1/aps3e",
+    name: "ARMSX3",
+    website: "https://github.com/ARMSX2/ARMSX3",
+    repository: "https://github.com/ARMSX2/ARMSX3",
     platforms: {
       windows: EmulatorSupportLevel.Unsupported,
       macos: EmulatorSupportLevel.Unsupported,
